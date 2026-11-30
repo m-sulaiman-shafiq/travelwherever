@@ -194,6 +194,15 @@ const blogs = [
     readTime: "7 min read",
     image: "https://travelwherever.com/skyscanner-vs-expedia.png",
   },
+  {
+    title: "Pakistan to Saudi Arabia for Umrah: Cheapest Months and Airlines",
+    slug: "pakistan-to-saudiarabia-umra-flights",
+    category: "Flight Price Comparison",
+    excerpt: "Pakistan to Saudi Arabia for Umrah: Cheapest Months and Airlines",
+    readTime: "7 min read",
+    image:
+      "https://travelwherever.com/pakistan-to-saudiarabia-umra-flights.png",
+  },
 ];
 
 export default function BlogPage() {
